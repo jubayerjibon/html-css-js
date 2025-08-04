@@ -1,0 +1,48 @@
+
+:root {
+    --fs-sm: clamp(12px, 5vw, 14px);
+}
+.border{
+    margin: 3px;
+}
+.flex{
+    display: flex;
+}
+.justif-center{
+    justify-content: center;
+}
+.item-center{
+    align-items: center;
+}
+
+.bg-black{
+    background-color: black;
+    color: white;
+}
+
+.bg-gray{
+    background-color: #121212;
+}
+
+.invert{
+    filter: invert(1);
+}
+
+.rounded{
+    border-radius: 7px;
+}
+
+.m-1{
+    margin: 10px;
+}
+.p-1{
+    padding: 10px;
+}
+
+.txt-under-line{
+    text-decoration: underline;
+}
+.fs_sm{
+    font-size: var(--fs-sm);
+}
+

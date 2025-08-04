@@ -1,0 +1,1308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="container flex bg-black">
+        <div class="left mobile_left" id="left">
+            <div class="home bg-gray rounded m-1 p-1">
+                <div class="logo"><a href="#"><img src="image/logo.svg" alt="spotify" class="invert"></a> <div id="mobile_menu_close"><img src="image/close.svg" alt="close icon"></div></div>
+                <ul>
+                    <li><a href="#"><img class="invert" src="image/home-icon.svg" alt="home">Home</a></li>
+                    <li><a href="#"><img class="invert" src="image/search-icon.svg" alt="search">Search</a></li>
+                </ul>
+            </div>
+            <div class="library rounded bg-gray m-1 p-1">
+                <div class="library-content">
+                    <div class="library-head bg-gray flex">
+                        <img src="image/playlist.svg" alt="playlist" class="invert">
+                        Your Library
+                    </div>
+                    <div class="playlist">
+                        <div class="playlist-cards">
+                            <section class="rounded">
+                                    <div class="song_list_heading">
+                                        <h3 class="playlist-card-heading">Your Local Library</h3>
+                                        <div class="song_list_open">
+                                            <img src="image/downArrow.svg" alt="arrow">
+                                        </div>
+                                    </div>
+                                    <div class="song_list_div">
+                                        <ul class="song_list">
+                                            <li>
+                                                <div class="song_list_left_div">
+                                                    <h5>Song Name</h5>
+                                                    <p>Description</p>
+                                                </div>
+                                                <div class="song_list_right_div">
+                                                    <span class="song_time">05:4</span>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="song_list_left_div">
+                                                    <h5>Song Name</h5>
+                                                    <p>Description</p>
+                                                </div>
+                                                <div class="song_list_right_div">
+                                                    <span class="song_time">05:4</span>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="song_list_left_div">
+                                                    <h5>Song Name</h5>
+                                                    <p>Description</p>
+                                                </div>
+                                                <div class="song_list_right_div">
+                                                    <span class="song_time">05:4</span>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="song_list_left_div">
+                                                    <h5>Song Name</h5>
+                                                    <p>Description</p>
+                                                </div>
+                                                <div class="song_list_right_div">
+                                                    <span class="song_time">05:4</span>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                            </section>
+                            <section class="rounded">
+                                    <h3 class="playlist-card-heading">Create your first playlist</h3>
+                                    <div class="playlist-card-subtitle">It's easy, we'll help you</div>
+                                    <div><button><span>Create playlist</span></button></div> 
+                            </section>
+                            <section class="rounded">
+                                <h3 class="playlist-card-heading">Let's find some podcasts to follow</h3>
+                                <div class="playlist-card-subtitle">We'll keep you updated on new episodes</div>
+                                <div><a draggable="false" href="/genre/podcasts-web"><span>Browse podcasts</span></a></div>
+                            </section>
+                        </div>
+                    </div>
+                </div>
+                <div class="library-footer rounded bg-gray">
+                    <div class="library-footer-link-block" data-testid="left-sidebar-legal-links">
+                        <div class="library-footer-links">
+                            <div><a href="https://www.spotify.com/us/legal/"><span>Legal</span></a></div>
+                            <div><a href="https://www.spotify.com/us/privacy/"><span>Privacy Center</span></a></div>
+                            <div><a href="https://www.spotify.com/us/legal/privacy-policy/"><span>Privacy
+                                        Policy</span></a></div>
+                            <div><a href="https://www.spotify.com/us/legal/cookies-policy/"><span>Cookies</span></a>
+                            </div>
+                            <div><a href="https://www.spotify.com/us/legal/privacy-policy/#s3"><span>About
+                                        Ads</span></a></div>
+                            <div><a href="https://www.spotify.com/us/accessibility/"><span>Accessibility</span></a>
+                            </div>
+                            <div><a href="https://www.spotify.com/us/legal/notice-at-collection/"><span>Notice at
+                                        Collection</span></a></div>
+                            <div>
+                                <button id="ot-sdk-btn" data-encore-id="buttonTertiary">
+                                    <span data-encore-id="type">Your Privacy Choices</span>
+                                </button>
+                            </div>
+                        </div>
+                        <a class="cookies-link" draggable="false" href="https://www.spotify.com/legal/cookies-policy/"
+                            target="_blank" rel="noopener">
+                            <span>Cookies</span>
+                        </a>
+                    </div>
+                    <div class="footer-lan-button">
+                        <button data-testid="language-selection-button" data-encore-id="buttonSecondary">
+                            <span aria-hidden="true">
+                                <svg data-encore-id="icon" role="img" aria-hidden="true" viewBox="0 0 16 16">
+                                    <path
+                                        d="M8.152 16H8a8 8 0 1 1 .152 0zm-.41-14.202c-.226.273-.463.713-.677 1.323-.369 1.055-.626 2.496-.687 4.129h3.547c-.06-1.633-.318-3.074-.687-4.129-.213-.61-.45-1.05-.676-1.323-.194-.235-.326-.285-.385-.296h-.044c-.055.007-.19.052-.391.296zM4.877 7.25c.062-1.771.34-3.386.773-4.624.099-.284.208-.554.329-.806a6.507 6.507 0 0 0-4.436 5.43h3.334zm-3.334 1.5a6.507 6.507 0 0 0 4.436 5.43 7.974 7.974 0 0 1-.33-.806c-.433-1.238-.71-2.853-.772-4.624H1.543zm4.835 0c.061 1.633.318 3.074.687 4.129.214.61.451 1.05.677 1.323.202.244.336.29.391.297l.044-.001c.06-.01.19-.061.385-.296.226-.273.463-.713.676-1.323.37-1.055.626-2.496.687-4.129H6.378zm5.048 0c-.061 1.771-.339 3.386-.772 4.624-.082.235-.171.46-.268.674a6.506 6.506 0 0 0 4.071-5.298h-3.03zm3.031-1.5a6.507 6.507 0 0 0-4.071-5.298c.097.214.186.44.268.674.433 1.238.711 2.853.772 4.624h3.031z">
+                                    </path>
+                                </svg>
+                            </span>
+                            <span>English</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="right border bg-gray">
+            <div class="header_div">
+                <div class="mobile_menu_icon_div" id="mobile_menu_icon_div"><img src="image/hamburger.svg" alt="mobile menu icon"></div>
+                <div class="home_icon_div">
+                    <img src="image/home-icon.svg" alt="Home Icon">
+                </div>
+                <div class="serach_div">
+                    <div class="search_icon">
+                        <img src="image/search-icon.svg" alt="serach icon">
+                    </div>
+                    <div class="search_box_div">
+                        <div class="search_box">
+                            <input type="text" placeholder="What do you want to play?">
+                        </div>
+                        <div class="bar_v"></div>
+                        <div class="search_browse">
+                            <img src="image/browse.png" alt="browse song">
+                        </div>
+                   </div>
+                </div>
+                <div class="menu_div">
+                    <ul class="header_menu">
+                        <li>Premium</li>
+                        <li>Support</li>
+                        <li>Download</li>
+                    </ul>
+                </div>
+                <div class="bar_v"></div>
+                <div class="sgin_div">
+                    <ul class="sgin_ul">
+                        <li class="downloadApp_li">
+                            <a href="#" class="fs_sm"><img src="image/download-circular.png" alt="Install app"> Install App</a>
+                        </li>
+                        <li>
+                            <a class="sign_btn fs_sm" href="#">Sign up</a>
+                        </li>
+                        <li>
+                            <a class="login_btn fs_sm" href="#">Login</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="main_container">
+                
+                <div class="sont_list_card_div">
+                    <div class="song_list_card_header">
+                        <h3>Trending song</h3>
+                        <a href="#">Show all</a>
+                    </div>
+                    <div class="song_list_cards">
+                        <ul id="sng_list_1" class="song_list_cards_ul">
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div id="left_scroll_btn_1" class="left_scroll_btn_div"><img src="image/leftAngle.svg" alt="Left Scroll button"></div>
+                    <div id="right_scroll_btn_1" class="right_scroll_btn_div"><img src="image/rightAngle.svg" alt="Right Scroll Button"></div>
+                </div>
+                <div class="sont_list_card_div">
+                    <div class="song_list_card_header">
+                        <h3>Popular artists</h3>
+                        <a href="#">Show all</a>
+                    </div>
+                    <div class="song_list_cards">
+                        <ul id="sng_list_2" class="song_list_cards_ul">
+                            <li class="song_list_card_li">
+                                <div class="song_list_card artist_card">
+                                    <div class="card_img_div">
+                                        <img src="image/artist.jpeg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card artist_card">
+                                    <div class="card_img_div">
+                                        <img src="image/artist.jpeg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card artist_card">
+                                    <div class="card_img_div">
+                                        <img src="image/artist.jpeg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card artist_card">
+                                    <div class="card_img_div">
+                                        <img src="image/artist.jpeg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card artist_card">
+                                    <div class="card_img_div">
+                                        <img src="image/artist.jpeg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card artist_card">
+                                    <div class="card_img_div">
+                                        <img src="image/artist.jpeg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card artist_card">
+                                    <div class="card_img_div">
+                                        <img src="image/artist.jpeg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card artist_card">
+                                    <div class="card_img_div">
+                                        <img src="image/artist.jpeg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card artist_card">
+                                    <div class="card_img_div">
+                                        <img src="image/artist.jpeg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card artist_card">
+                                    <div class="card_img_div">
+                                        <img src="image/artist.jpeg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card artist_card">
+                                    <div class="card_img_div">
+                                        <img src="image/artist.jpeg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            
+                        </ul>
+                    </div>
+                    <div id="left_scroll_btn_2" class="left_scroll_btn_div"><img src="image/leftAngle.svg" alt="Left Scroll button"></div>
+                    <div id="right_scroll_btn_2" class="right_scroll_btn_div"><img src="image/rightAngle.svg" alt="Right Scroll Button"></div>
+                </div>
+                <div class="sont_list_card_div">
+                    <div class="song_list_card_header">
+                        <h3>Trending song</h3>
+                        <a href="#">Show all</a>
+                    </div>
+                    <div class="song_list_cards">
+                        <ul id="sng_list_3" class="song_list_cards_ul">
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div id="left_scroll_btn_3" class="left_scroll_btn_div"><img src="image/leftAngle.svg" alt="Left Scroll button"></div>
+                    <div id="right_scroll_btn_3" class="right_scroll_btn_div"><img src="image/rightAngle.svg" alt="Right Scroll Button"></div>
+                </div>
+                <div class="sont_list_card_div">
+                    <div class="song_list_card_header">
+                        <h3>Trending song</h3>
+                        <a href="#">Show all</a>
+                    </div>
+                    <div class="song_list_cards">
+                        <ul id="sng_list_4" class="song_list_cards_ul">
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div id="left_scroll_btn_4" class="left_scroll_btn_div"><img src="image/leftAngle.svg" alt="Left Scroll button"></div>
+                    <div id="right_scroll_btn_4" class="right_scroll_btn_div"><img src="image/rightAngle.svg" alt="Right Scroll Button"></div>
+                </div>
+                <div class="sont_list_card_div">
+                    <div class="song_list_card_header">
+                        <h3>Trending song</h3>
+                        <a href="#">Show all</a>
+                    </div>
+                    <div class="song_list_cards">
+                        <ul id="sng_list_5" class="song_list_cards_ul">
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div id="left_scroll_btn_5" class="left_scroll_btn_div"><img src="image/leftAngle.svg" alt="Left Scroll button"></div>
+                    <div id="right_scroll_btn_5" class="right_scroll_btn_div"><img src="image/rightAngle.svg" alt="Right Scroll Button"></div>
+                </div>
+                <div class="sont_list_card_div">
+                    <div class="song_list_card_header">
+                        <h3>Trending song</h3>
+                        <a href="#">Show all</a>
+                    </div>
+                    <div class="song_list_cards">
+                        <ul id="sng_list_6" class="song_list_cards_ul">
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="song_list_card_li">
+                                <div class="song_list_card">
+                                    <div class="card_img_div">
+                                        <img src="image/cover.jpg" alt="Song image">
+                                        <div class="play_btn_div"><img src="image/play.svg" alt="play button icon"></div>
+                                    </div>
+                                    <div class="card_details">
+                                        <h4>Saiyaara (From "Saiyaara")</h4>
+                                        <p class="card_txt">Tanishk Bagchi, Faheem Abdullah, Arsian Nizami,....</p>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div id="left_scroll_btn_6" class="left_scroll_btn_div"><img src="image/leftAngle.svg" alt="Left Scroll button"></div>
+                    <div id="right_scroll_btn_6" class="right_scroll_btn_div"><img src="image/rightAngle.svg" alt="Right Scroll Button"></div>
+                </div>
+            </div>
+            <div class="song_player_botton_div">
+                    <div class="song_elements_div">
+                        <div class="song_name">
+                            <p>Prem tumi....</p>
+                        </div>
+                        <div class="song_buttons">
+                            <img id="prev_song" src="/image/prevsong.svg" alt="previous song">
+                            <img id="puse_song" src="/image/play.svg" alt="pause song">
+                            <img id="next_song" src="/image/nextsong.svg" alt="next song">
+                        </div>
+                        <div class="song_time_div">
+                            <span class="sitart_time">0:01</span>
+                            <span>/</span>
+                            <span class="end_time">5:56</span>
+                        </div>
+                    </div>
+                    <div class="song_range">
+                        <input type="range" id="song_range">
+                    </div>
+                </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+
+</html>
