@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A simple todo app</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="nav_bar">
+        <div class="logo">
+            <h1>J2TODO APP</h1>
+        </div>
+        <button class="btn" id="add_task_btn">Add Task +</button>
+    </nav>
+    <section>
+        <div id="todo" class="taskContainer">
+            <div class="container_title">
+                <h3>To Do</h3>
+                <h3 class="count">Count</h3>
+            </div>
+        </div>
+        <div id="progress" class="taskContainer">
+            <div class="container_title">
+                <h3>Progress</h3>
+                <h3 class="count">Count</h3>
+            </div>
+        </div>
+        <div id="done" class="taskContainer">
+            <div class="container_title">
+                <h3>Done</h3>
+                <h3 class="count">Count</h3>
+            </div>
+        </div>
+    </section>
+    <div class="modal add_new_task">
+        <div class="bg"></div>
+        <div class="center">
+            <input type="text" id="task_title" placeholder="Task Title" />
+            <textarea name="task_desc" placeholder="Task Description" id="task_desc"></textarea>
+            <button class="add_task_btn btn" id="add_new_task">Add Task</button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

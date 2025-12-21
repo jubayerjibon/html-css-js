@@ -1,0 +1,160 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+:root {
+    --bg-primary-color: #141414;
+    --bg-secondary-color: #1a1a1a;
+
+    --text-primary-color: #e6e6e6;
+
+    --bg-button-color: #c94832;
+
+    --bg-task-color: #2e2e2e;
+
+    --bg-modal-primary-trans-color: #2b2b2b7a;
+
+    /* spacing var */
+    --space-xs: 4px;
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-lg: 24px;
+    --space-xl: 32px;
+    --space-2xl: 40px;
+    --space-3xl: 48px;
+
+    /* Border radius  */
+    --border-radius-sm: 5px;
+}
+
+
+html {
+    background-color: var(--bg-primary-color);
+    color: var(--text-primary-color);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+main,
+section{
+    width: 100%;
+    height: 100%;
+}
+
+.btn {
+    padding: var(--space-sm) var(--space-md);
+    border: none;
+    border-radius: var(--border-radius-sm);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn.btn:hover {
+    transform: scale(1.1);
+}
+section {
+    padding: var(--space-2xl);
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-md);
+
+}
+
+.nav_bar{
+    padding: var(--space-md);
+    border-bottom: 2px solid var(--bg-secondary-color);
+    display: flex;
+    justify-content: space-between;
+}
+.taskContainer{
+    background-color: var(--bg-secondary-color);
+    border-radius: var(--border-radius-sm);
+    padding: var(--space-sm);
+    width: 100%;
+    flex-grow: 1;
+    transition: all 0.7s cubic-bezier(0.19, 1, 0.22, 1);
+}
+.hover_over {
+    border: 1px dashed var(--text-primary-color);
+    transform: scale(1.02);
+}
+.container_title{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--bg-primary-color);
+    padding-bottom: var(--space-md);
+    margin-bottom: var(--space-md);
+}
+
+.task {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    border: 1px solid var(--bg-secondary-color);
+    background-color: var(--bg-task-color);
+    border-radius: var(--border-radius-sm);
+    padding: var(--space-sm);
+    cursor: grab;
+}
+
+.task .btn {
+    align-self: flex-end;
+    background-color: var(--bg-button-color);
+    color: var(--text-primary-color);
+}
+
+.modal {
+    position: fixed;
+    height: 100vh;
+    width: 100vw;
+    top: 0;
+    left: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal.active {
+    display: flex !important;
+}
+
+.modal .bg {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background-color: var(--bg-modal-primary-trans-color);
+    backdrop-filter: blur(5px);
+}
+
+.modal .center {
+    background-color: var(--bg-secondary-color);
+    padding: var(--space-2xl);
+    border-radius: var(--border-radius-sm);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    z-index: 10;
+}
+
+.modal .center input, .modal .center textarea, .modal .center  select {
+    background-color: var(--bg-task-color);
+    border: none;
+    outline: none;
+    color: var(--text-primary-color);
+    padding: var(--space-sm);
+    border-radius: var(--border-radius-sm);
+}
+
+.modal .center button {
+    background-color: var(--bg-button-color);
+    color: var(--text-primary-color);
+    align-self: center;
+}
+
+
